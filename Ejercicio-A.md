@@ -18,4 +18,21 @@ Edad:42
 email:jcampos@gmail.com
 cp:55130
 municipio:Ecatepec
+
+/////////////////////////////////////////////////////////////
+
+-- Crear 2 calses una que se llame UsuarioMayor y otra que se llame UsuarioMenor.
+Ambas deben heredar la clase usuario
+
+--Crear una interfaz que se llame RecomendarBerbidas y que tenga un método recomendar que reciba un parámetro de tipo bebida
+
+--Implementar la interfaz en las dos clases anteriores
+
+--en la clase bebida declarar un atributo de tipo String que se llame tipo, igualmente declarar un atributo de tipo  
+String [] bebidas
+arreglo de String
+En esa misma clase generar un método que se llame obtener recomendaciones.
+Allí crear un arreglo con 5 bebidas alcohólicas y 5 no alcohólicas
+
+Si el tipo de bebida es alcohólica regresar el arreglo de bebidas alcohólicas y si el tipo es no alcohólicas regresar el tipo de arreglos de no alcohólicas  
  
